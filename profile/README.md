@@ -28,13 +28,13 @@ Palinode is a lab for Apple-focused development. We craft lightweight, highly ef
 ### 📦 Currently in Development
 We are currently building out the foundation of our package library. Check back often as we release our first stable versions.
 
-* **[Core-Framework-Name]** - *Brief description of what this does.*
-* **[Utility-Package-Name]** - *Brief description of what this does.*
+* ** W.A.V.E ** - * It is a control center for all your healthcare data with all the connectivity to the other vital preifereal application data linked into one with all the core datapoints necessary for human to focus on in a GUI format following by key trusted way to improve the necessary factor if needed*
+* **strata ** - *Local Workspace manager with fast switching and easier managment between multiple project working in parallel.*
 
 ---
 
 ### 🤝 How to Join the Orbit
-We are in the early stages, which is the best time to shape the future of Cupernova.
+We are in the early stages, which is the best time to shape the future of Palinode.
 
 - **Explore:** Star our repositories to stay updated on the latest releases.
 - **Test:** Use our beta packages in your projects and report issues.
