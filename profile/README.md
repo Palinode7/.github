@@ -1,8 +1,8 @@
 
 
-  <h1>Sentric</h1>
+  <h1>Palinode</h1>
 
-  <p><b>Packages for People. Projects for iOS & macOS.</b></p>
+  <p><b>Projects for iOS & macOS & Python for People and Healthcare .</b></p>
 
   <p>
     <img src="https://img.shields.io/badge/Platform-iOS%20%7C%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
@@ -14,7 +14,7 @@
 ---
 
 ###  The Ecosystem
-Cupernova is a laboratory for Apple-focused development. We craft lightweight, highly efficient Swift packages that feel like native extensions of the Apple SDKs.
+Palinode is a lab for Apple-focused development. We craft lightweight, highly efficient Swift packages and project that feel like native extensions of the Apple SDKs.
 
 ### 🛠️ Tech Stack
 | Core | Scripting & Tooling | Design Philosophy |
