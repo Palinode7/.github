@@ -10,7 +10,7 @@
 
 ## About
 
-**Cupernova** is a fresh organization focused on building open-source packages and projects for iOS and macOS development. We're just getting started and actively working on new packages.
+**Palinode** is a fresh organization focused on building open-source packages and projects for iOS and macOS development. We're just getting started and actively working on new packages.
 
 ## Tech Stack
 
@@ -34,6 +34,6 @@ We welcome contributions! Here's how you can help:
 ---
 
 <div align="center">
-  <sub>Built with ❤️ by the Cupernova community</sub>
+  <sub>Built with ❤️ by the Palinode community</sub>
 </div>
 
