@@ -1,7 +1,7 @@
 <div align="center">
   <img src="logo.png" alt="Cupernova Logo" width="200"/>
   
-  # Cupernova
+  # Palinode
   
   *Packages for people. Projects for iOS and macOS.*
 </div>
